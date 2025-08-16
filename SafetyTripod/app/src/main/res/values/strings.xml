@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Safety Tripod</string>
+    <string name="main_image">main_image</string>
+    <string name="main_content">main_content</string>
+    <string name="button_manual">수동주행모드</string>
+    <string name="button_auto">"자율주행모드"</string>
+</resources>
